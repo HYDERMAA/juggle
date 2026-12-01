@@ -338,6 +338,10 @@ No. The skill is text, and the ledger script writes one local file. No accounts,
 
 </details>
 
+## Support this skill
+
+Juggle is free and stays free under the MIT licence. If it saves you time and you want to back its development (or grab a packaged zip ready for Claude.ai), you can pick up the [Juggle Supporter Pack (£15)](https://payhip.com/b/SAK02).
+
 <br>
 
 <p align="center">
